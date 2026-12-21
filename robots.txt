@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pureunsol-aircon.github.io/sitemap.xml
