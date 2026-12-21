@@ -20,6 +20,9 @@
 <meta name="twitter:title" content="푸른솔에어컨 — 인천 에어컨 설치·이전설치 전문">
 <meta name="twitter:description" content="인천·부천·서울 서부권 가정용·상업용 에어컨 설치·이전설치·배관 재시공 전문. 11년차 현장 경력, 설치 후 2년 무상 A/S, 무료 견적.">
 <meta name="twitter:image" content="https://pureunsol-aircon.github.io/hero-pine.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"푸른솔에어컨 홍보 영상","description":"인천 에어컨 설치·이전설치 전문 푸른솔에어컨의 21초 홍보 영상. 11년차 현장 경력, LG전자 시스템에어컨 시공 자격, 설치 후 2년 무상 A/S.","thumbnailUrl":"https://pureunsol-aircon.github.io/assets/pureunsol-aircon-promo-poster.jpg","uploadDate":"2026-12-21T19:00:00+09:00","duration":"PT21S","contentUrl":"https://pureunsol-aircon.github.io/assets/pureunsol-aircon-promo.mp4","embedUrl":"https://pureunsol-aircon.github.io/#promo"}
+</script>
 <style>
 /*
   v4 — 소나무(Sol/Pine) 테마 · 섹션별 색감 밴드 & 시인성 개선:
@@ -419,6 +422,43 @@ html, body {
 .band-dark .section-head h2 { color: #FFFFFF; }
 .band-dark .section-head h2::before { background: var(--leaf-bright); }
 .band-dark .section-head p { color: var(--on-dark-muted); }
+
+/* Promo video */
+.promo-video-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #04100B;
+  border: 1px solid rgba(167, 243, 208, 0.30);
+  box-shadow: 0 12px 30px rgba(4, 17, 12, 0.35);
+}
+
+.promo-video-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #04100B;
+}
+
+.promo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-top: 12px;
+  font-size: 13.5px;
+  color: var(--on-dark-muted);
+}
+
+.promo-meta strong { color: var(--on-dark-accent-soft); }
+
+.promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
 
 /* Grids & Cards */
 .grid-3 {
@@ -1602,6 +1642,27 @@ html, body {
         <strong>09:00 ~ 22:00</strong>
         <span>매일 전화 상담</span>
       </div>
+    </div>
+  </section>
+
+  <section class="section band band-dark" id="promo">
+    <div class="section-head">
+      <h2>푸른솔에어컨 홍보 영상</h2>
+      <p>가정용부터 대형 오피스·상업용까지 — 11년차 기술자가 직접 시공하는 현장과 설치 후 2년 무상 A/S 약속을 21초 영상으로 담았습니다.</p>
+    </div>
+    <div class="promo-video-frame">
+      <video controls playsinline preload="metadata" poster="assets/pureunsol-aircon-promo-poster.jpg" width="1280" height="720" aria-label="푸른솔에어컨 홍보 영상 (21초)">
+        <source src="assets/pureunsol-aircon-promo.mp4" type="video/mp4">
+        이 브라우저에서는 동영상을 재생할 수 없습니다. <a href="assets/pureunsol-aircon-promo.mp4">홍보 영상 내려받기</a>
+      </video>
+    </div>
+    <div class="promo-meta">
+      <span><strong>푸른솔에어컨</strong> · 인천 에어컨 설치·이전설치 전문</span>
+      <span>🔊 소리 켜고 보기 · 21초</span>
+    </div>
+    <div class="promo-actions">
+      <a class="btn-secondary" href="tel:0507-1343-0163">전화 상담 · 견적 문의</a>
+      <a class="btn-secondary" href="https://open.kakao.com/o/sAEqLq2i" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
     </div>
   </section>
 
